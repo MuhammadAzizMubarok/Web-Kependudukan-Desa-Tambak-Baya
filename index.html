@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src https://cdn.jsdelivr.net https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<style>#view-admin,#view-login{display:none!important}</style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Desa Tambak Baya</title>
+<script>const MODE="publik";</script>
+    <link id="favicon" rel="icon" type="image/png" href="">
+
+    <!-- Bootstrap 5 + Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navPublik" data-bs-root-margin="0px 0px -55%" tabindex="0">
+
+<!-- ===================================================================== -->
+<!-- VIEW 1: WEBSITE DESA (PUBLIK)                                          -->
+<!-- ===================================================================== -->
+<div id="view-publik">
+
+    <!-- Top Bar -->
+    <div class="bg-navy-950 text-white-50 small-xs py-2 border-bottom border-light border-opacity-10">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div class="d-flex flex-wrap gap-3" style="color:#E0F2FE">
+                <span><i class="bi bi-telephone me-1 text-info"></i><span data-info="telepon"></span></span>
+                <span><i class="bi bi-envelope me-1 text-info"></i><span data-info="email"></span></span>
+                <span class="d-none d-sm-inline"><i class="bi bi-clock me-1 text-info"></i><span data-info="jam"></span></span>
+            </div>
+            <span id="pub-pemutakhiran" style="color:#BAE6FD"></span>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl navbar-desa border-bottom shadow-sm sticky-top py-2">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 me-xl-2" href="#beranda">
+                <img class="logo-desa" alt="Logo Desa Tambakbaya" width="48" height="48" style="object-fit:contain">
+                <span>
+                    <span class="brand-title d-block">PEMERINTAH DESA TAMBAK BAYA</span>
+                    <span class="brand-sub d-block">Kecamatan Garawangi, Kabupaten Kuningan</span>
+                </span>
+            </a>
+            <button class="navbar-toggler border" type="button" data-bs-toggle="collapse" data-bs-target="#navPublik" aria-controls="navPublik" aria-expanded="false" aria-label="Buka menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navPublik">
+                <ul class="navbar-nav mx-auto gap-xl-1 py-3 py-xl-0">
+                    <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profil">Profil Desa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#statistik">Data Penduduk</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bantuan">Bantuan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#berita">Berita</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+                
+            </div>
+        </div>
+    </nav>
+
+    <!-- Pengumuman -->
+    <div class="bg-sky-soft border-bottom border-sky small-xs text-brand">
+        <div class="container d-flex align-items-center gap-3 py-2">
+            <span class="badge bg-brand text-uppercase">Pengumuman</span>
+            <div class="marquee-wrap">
+                <span class="marquee" data-info="pengumuman"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <header id="beranda" class="hero">
+        <div class="container position-relative">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill hero-badge fw-medium px-3 py-2 mb-3"><i class="bi bi-patch-check-fill text-info me-1"></i> Website Resmi Pemerintah Desa</span>
+                    <h1 class="display-5 fw-800 lh-sm mb-2">Selamat Datang di<br><span style="color:#BAE6FD">Desa Tambak Baya</span></h1>
+                    <p class="fst-italic fw-semibold mb-3" style="color:#E0F2FE">“Sugih Mukti Kerta Raharja”</p>
+                    <p class="lead fs-6 mb-4">Sistem Informasi Pendataan Kependudukan Desa Tambak Baya, Kecamatan Garawangi, Kabupaten Kuningan. Menyajikan data kependudukan yang akurat, mutakhir, dan terbuka untuk mendukung pembangunan desa serta pelayanan kepada masyarakat.</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="#statistik" class="btn btn-light text-brand fw-bold px-4 py-2"><i class="bi bi-bar-chart-line me-1"></i> Lihat Data Penduduk</a>
+                    </div>
+                    <hr class="border-light opacity-25 my-4">
+                    <div class="d-flex flex-wrap gap-3 small-xs" style="color:#BAE6FD">
+                        <span>Kode Wilayah Kemendagri: <strong class="text-white mono">32.08.09.2008</strong></span>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-flex justify-content-center">
+                    <div class="hero-logo"><img class="logo-desa" alt="Lambang Desa Tambakbaya"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container pb-5" style="margin-top:-3rem; position:relative;">
+
+        <!-- KPI -->
+        <section class="row g-3 mb-5">
+            <div class="col-sm-6 col-lg-3">
+                <div class="card card-shadow kpi-card h-100"><div class="card-body p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="kpi-label">Total Penduduk</span><span class="kpi-icon"><i class="bi bi-people"></i></span></div>
+                    <div class="d-flex align-items-baseline gap-2"><span class="kpi-value" id="pub-total"></span><span class="small text-muted-2">Jiwa</span></div>
+                    <p class="small-xs text-muted-2 mt-2 mb-0">Penduduk aktif berdomisili tetap</p>
+                </div></div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="card card-shadow kpi-card h-100" style="border-top-color:#13538A"><div class="card-body p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="kpi-label">Kepala Keluarga</span><span class="kpi-icon"><i class="bi bi-house-door"></i></span></div>
+                    <div class="d-flex align-items-baseline gap-2"><span class="kpi-value" id="pub-kk"></span><span class="small text-muted-2">KK</span></div>
+                    <p class="small-xs text-muted-2 mt-2 mb-0" id="pub-kk-ket"></p>
+                </div></div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="card card-shadow kpi-card h-100" style="border-top-color:#0284C7"><div class="card-body p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="kpi-label">Laki-Laki</span><span class="kpi-icon"><i class="bi bi-gender-male"></i></span></div>
+                    <div class="d-flex align-items-baseline gap-2"><span class="kpi-value" id="pub-l"></span><span class="small text-muted-2" id="pub-l-persen"></span></div>
+                    <p class="small-xs text-muted-2 mt-2 mb-0" id="pub-rasio"></p>
+                </div></div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="card card-shadow kpi-card h-100" style="border-top-color:#38BDF8"><div class="card-body p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="kpi-label">Perempuan</span><span class="kpi-icon"><i class="bi bi-gender-female"></i></span></div>
+                    <div class="d-flex align-items-baseline gap-2"><span class="kpi-value" id="pub-p"></span><span class="small text-muted-2" id="pub-p-persen"></span></div>
+                    <p class="small-xs text-muted-2 mt-2 mb-0">Berdomisili di desa</p>
+                </div></div>
+            </div>
+        </section>
+
+        <!-- Profil -->
+        <section id="profil" class="row g-4 mb-5">
+            <div class="col-lg-8">
+                <div class="card card-shadow h-100"><div class="card-body p-4 p-md-5">
+                    <p class="eyebrow">Keterangan Kependudukan</p>
+<h2 class="h4 section-title mb-3">Gambaran Penduduk Desa Tambak Baya</h2>
+<p class="text-secondary small lh-lg" id="pub-ket-teks"></p>
+<div class="row g-2 text-center mb-3" id="pub-ket-grid"></div>
+<ul class="small text-secondary mb-0 ps-3 lh-lg"><li>Penduduk yang dihitung adalah warga berstatus tetap dan pendatang yang tercatat dalam Kartu Keluarga.</li><li>Warga yang pindah keluar atau meninggal otomatis tidak lagi dihitung.</li><li>Kelahiran, kematian, dan perpindahan penduduk dapat dilaporkan ke Kantor Desa.</li></ul>
+                </div></div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card card-shadow h-100"><div class="card-body p-4">
+                    <p class="eyebrow">Profil Singkat</p>
+                    <h3 class="h5 section-title mb-3">Data Wilayah</h3>
+                    <ul class="list-group list-group-flush small">
+                        <li class="list-group-item px-0 d-flex justify-content-between"><span class="text-muted-2">Kecamatan</span><strong>Garawangi</strong></li>
+                        <li class="list-group-item px-0 d-flex justify-content-between"><span class="text-muted-2">Kabupaten</span><strong>Kuningan</strong></li>
+                        <li class="list-group-item px-0 d-flex justify-content-between"><span class="text-muted-2">Provinsi</span><strong>Jawa Barat</strong></li>
+                        <li class="list-group-item px-0 d-flex justify-content-between"><span class="text-muted-2">Jumlah Dusun</span><strong>2 Dusun</strong></li>
+                        <li class="list-group-item px-0 d-flex justify-content-between"><span class="text-muted-2">RW / RT</span><strong id="pub-rtrw"></strong></li>
+                        <li class="list-group-item px-0 d-flex justify-content-between"><span class="text-muted-2">Kode Pos</span><strong>45571</strong></li>
+                    </ul>
+                    <div class="alert bg-sky-soft border-sky small-xs mt-3 mb-0">
+                        <p class="fw-bold text-brand mb-1">Visi Desa</p>
+                        <p class="mb-0 text-secondary" data-info="visi"></p>
+                    </div>
+                </div></div>
+            </div>
+        </section>
+
+        <!-- Statistik -->
+        <div id="statistik" class="text-center mx-auto mb-4" style="max-width:40rem">
+            <p class="eyebrow">Statistik Kependudukan</p>
+            <h2 class="section-title">Data Penduduk Desa Tambak Baya</h2>
+            <p class="text-muted-2 small mb-0">Data agregat kependudukan Desa Tambak Baya yang diperbarui secara berkala.</p>
+        </div>
+
+        <section class="row g-4 mb-4">
+            <div class="col-lg-8">
+                <div class="card card-shadow h-100">
+                    <div class="card-header bg-white p-4 d-flex flex-column flex-sm-row justify-content-between gap-3">
+                        <div>
+                            <h3 class="h6 fw-bold mb-1">Distribusi Penduduk Berdasarkan Wilayah Dusun</h3>
+                            <p class="small-xs text-muted-2 mb-0">Perbandingan jumlah penduduk laki-laki dan perempuan di tiap dusun</p>
+                        </div>
+                        <select id="pub-filter-dusun" class="form-select form-select-sm w-auto align-self-start" onchange="renderGrafik(hitung())">
+                            <option value="ALL">Tampilkan Semua Dusun</option>
+                            <option value="0">Dusun I</option>
+                            <option value="1">Dusun II</option>
+                        </select>
+                    </div>
+                    <div class="card-body p-4"><div style="height:16rem"><canvas id="publicDusunChart"></canvas></div></div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card card-shadow h-100">
+                    <div class="card-header bg-white p-4">
+                        <h3 class="h6 fw-bold mb-1">Struktur Kelompok Usia</h3>
+                        <p class="small-xs text-muted-2 mb-0">Klasifikasi demografi berdasarkan rentang umur</p>
+                    </div>
+                    <div class="card-body p-4">
+                        <div style="height:11rem"><canvas id="publicUsiaChart"></canvas></div>
+                        <ul id="pub-usia-legenda" class="list-unstyled small-xs mt-4 mb-0 d-grid gap-2"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row g-4 mb-4">
+            <div class="col-lg-6">
+                <div class="card card-shadow h-100">
+                    <div class="card-header bg-white p-4">
+                        <h3 class="h6 fw-bold mb-1">Komposisi Tingkat Pendidikan Terakhir</h3>
+                        <p class="small-xs text-muted-2 mb-0">Jenjang pendidikan yang ditamatkan penduduk Desa Tambak Baya</p>
+                    </div>
+                    <div id="pub-pendidikan" class="card-body p-4 small-xs d-grid gap-3"></div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card card-shadow h-100">
+                    <div class="card-header bg-white p-4">
+                        <h3 class="h6 fw-bold mb-1">Distribusi Mata Pencaharian Utama</h3>
+                        <p class="small-xs text-muted-2 mb-0">Klasifikasi jenis pekerjaan penduduk usia kerja</p>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle small mb-0">
+                            <thead><tr><th>Jenis Pekerjaan</th><th class="text-end">L</th><th class="text-end">P</th><th class="text-end">Total</th></tr></thead>
+                            <tbody id="pub-pekerjaan">
+                                </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card card-shadow mb-5">
+            <div class="card-header bg-white p-4 d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <div>
+                    <h3 class="h6 fw-bold mb-1" id="pub-mutasi-judul"></h3>
+                    <p class="small-xs text-muted-2 mb-0">Ringkasan perubahan jumlah penduduk pada tahun berjalan</p>
+                </div>
+            </div>
+            <div class="card-body p-4">
+                <div class="row g-3 text-center text-sm-start">
+                    <div class="col-6 col-md-3"><div class="p-3 rounded-3 bg-sky-soft border border-sky h-100"><p class="kpi-label mb-1"><i class="bi bi-plus-circle me-1"></i>Lahir</p><p class="h4 fw-800 text-brand mb-0" id="pub-m-lahir"></p><p class="small-xs text-muted-2 mb-0 mt-1">Tahun berjalan</p></div></div>
+                    <div class="col-6 col-md-3"><div class="p-3 rounded-3 bg-light border h-100"><p class="kpi-label mb-1"><i class="bi bi-dash-circle me-1"></i>Meninggal</p><p class="h4 fw-800 mb-0" id="pub-m-mati"></p><p class="small-xs text-muted-2 mb-0 mt-1">Tahun berjalan</p></div></div>
+                    <div class="col-6 col-md-3"><div class="p-3 rounded-3 bg-sky-soft border border-sky h-100"><p class="kpi-label mb-1"><i class="bi bi-box-arrow-in-right me-1"></i>Datang</p><p class="h4 fw-800 text-sky mb-0" id="pub-m-datang"></p><p class="small-xs text-muted-2 mb-0 mt-1">Masuk ber-SKPWNI</p></div></div>
+                    <div class="col-6 col-md-3"><div class="p-3 rounded-3 bg-light border h-100"><p class="kpi-label mb-1"><i class="bi bi-box-arrow-right me-1"></i>Pindah</p><p class="h4 fw-800 mb-0" id="pub-m-keluar"></p><p class="small-xs text-muted-2 mb-0 mt-1">Pindah domisili</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bantuan sosial (hanya rekap) -->
+        <section id="bantuan" class="mb-5">
+            <div class="text-center mx-auto mb-4" style="max-width:40rem">
+                <p class="eyebrow">Transparansi</p>
+                <h2 class="section-title">Penerima Bantuan Sosial</h2>
+                <p class="text-muted-2 small mb-0">Rekap jumlah penerima per program dan dusun. Nama dan NIK tidak ditampilkan untuk melindungi data pribadi warga.</p>
+            </div>
+            <div class="row g-3 mb-3" id="pub-bantuan-kartu"></div>
+            <div class="card card-shadow overflow-hidden mb-3"><div class="table-responsive">
+                <table class="table table-hover align-middle small mb-0 text-center">
+                    <thead><tr><th class="text-start">Dusun</th><th>PKH</th><th>BPNT / Sembako</th><th>BLT Dana Desa</th></tr></thead>
+                    <tbody id="pub-bantuan-dusun"></tbody>
+                </table>
+            </div></div>
+            <div class="alert bg-sky-soft border-sky small d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-0">
+                <span>Ingin mengecek status bantuan Anda sendiri? Gunakan layanan resmi Kementerian Sosial, atau datang ke Kantor Desa untuk BLT Dana Desa.</span>
+                <a class="btn btn-brand btn-sm text-nowrap" href="https://cekbansos.kemensos.go.id" target="_blank" rel="noopener">Cek Bansos Kemensos <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+            </div>
+        </section>
+
+        <!-- Berita -->
+        <section id="berita" class="mb-5">
+            <div class="mb-3"><p class="eyebrow">Kabar Desa</p><h2 class="section-title mb-0">Berita & Kegiatan</h2></div>
+            <div class="row g-2 mb-4">
+                <div class="col-md-4"><input id="bf-cari" class="form-control form-control-sm" placeholder="Cari berita..." oninput="bTampil=6;renderBerita()"></div>
+                <div class="col-6 col-md-4"><select id="bf-periode" class="form-select form-select-sm" aria-label="Periode" onchange="bTampil=6;renderBerita()"></select></div>
+                <div class="col-6 col-md-4"><select id="bf-kat" class="form-select form-select-sm" aria-label="Kategori" onchange="bTampil=6;renderBerita()"></select></div>
+            </div>
+            <div class="row g-4" id="pub-berita"></div>
+            <div class="text-center mt-4"><button id="bf-lagi" class="btn btn-soft btn-sm d-none" onclick="bTampil+=6;renderBerita()">Tampilkan berita lainnya</button></div>
+        </section>
+
+        <!-- Perangkat Desa -->
+        <section id="perangkat" class="mb-5">
+            <div class="text-center mx-auto mb-4" style="max-width:40rem"><p class="eyebrow">Perangkat Desa</p><h2 class="section-title">Struktur Pemerintahan Desa</h2></div>
+            <div class="card card-shadow mx-auto overflow-hidden" style="max-width:20rem">
+                <img id="kades-foto" alt="Kepala Desa Tambak Baya" class="w-100" style="aspect-ratio:4/5;object-fit:cover;object-position:top">
+                <div class="card-body text-center p-4"><span class="badge bg-sky-badge mb-2">Kepala Desa</span><h3 class="h5 fw-800 mb-1" data-info="namaKades"></h3><p class="small-xs text-muted-2 mb-0">Pemerintah Desa Tambak Baya</p></div>
+            </div>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak">
+            <div class="card border-0 bg-brand text-white card-shadow"><div class="card-body p-4 p-md-5">
+                <p class="small-xs fw-bold text-uppercase mb-2" style="color:#BAE6FD;letter-spacing:.08em">Hubungi Kami</p>
+                <h2 class="h4 fw-800 mb-4">Kantor Desa Tambak Baya</h2>
+                <ul class="list-unstyled row g-3 small mb-0" style="color:#E0F2FE">
+                    <li class="col-md-6 d-flex gap-3"><i class="bi bi-geo-alt fs-5 text-info"></i><span>Jl. Raya Desa Tambak Baya No. 01, Kec. Garawangi, Kab. Kuningan, Jawa Barat 45571</span></li>
+                    <li class="col-md-6 d-flex gap-3"><i class="bi bi-clock fs-5 text-info"></i><span data-info="jam"></span></li>
+                    <li class="col-md-6 d-flex gap-3"><i class="bi bi-telephone fs-5 text-info"></i><span data-info="telepon"></span></li>
+                    <li class="col-md-6 d-flex gap-3"><i class="bi bi-envelope fs-5 text-info"></i><span data-info="email"></span></li>
+                </ul>
+            </div></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-brand small" style="color:#BAE6FD">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-md-5">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <img class="logo-desa" alt="Logo Desa Tambakbaya" width="52" height="52" style="object-fit:contain">
+                        <div><p class="fw-800 text-white text-uppercase mb-0">Desa Tambak Baya</p><p class="mb-0 small-xs">Sugih Mukti Kerta Raharja</p></div>
+                    </div>
+                    <p class="small-xs mb-0 lh-lg">Website resmi Pemerintah Desa Tambak Baya sebagai sarana keterbukaan informasi publik dan pelayanan kependudukan.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <p class="fw-bold text-white text-uppercase small-xs mb-3" style="letter-spacing:.06em">Tautan Cepat</p>
+                    <ul class="list-unstyled d-grid gap-2 small-xs mb-0">
+                        <li><a href="#profil">Profil Desa</a></li>
+                        <li><a href="#statistik">Data Penduduk</a></li>
+                        <li><a href="#berita">Berita Desa</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-4">
+                    <p class="fw-bold text-white text-uppercase small-xs mb-3" style="letter-spacing:.06em">Alamat Kantor</p>
+                    <p class="small-xs lh-lg mb-1">Jl. Raya Desa Tambak Baya No. 01, Kec. Garawangi, Kab. Kuningan, Jawa Barat 45571</p>
+                    <p class="small-xs mb-0"><span data-info="email"></span></p>
+                </div>
+            </div>
+        </div>
+        <div class="border-top border-light border-opacity-10">
+            <div class="container py-3 d-flex flex-column flex-sm-row justify-content-between gap-1 small-xs" style="color:rgba(186,230,253,.75)">
+                <span>© 2026 Pemerintah Desa Tambak Baya — Kabupaten Kuningan</span>
+                <span>Sistem Informasi Pendataan Kependudukan Desa</span>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<!-- ===================================================================== -->
+<!-- VIEW 2: DASHBOARD OPERATOR                                             -->
+<!-- ===================================================================== -->
+<div id="view-login" class="d-none"><div class="container py-5" style="max-width:34rem">
+<div class="text-center mb-4"><img class="logo-desa" width="64" height="64" alt="Logo" style="object-fit:contain"><h1 class="h4 fw-800 mt-2 mb-1" id="lg-judul"></h1><p class="small-xs text-muted-2 mb-0">Khusus operator Pemerintah Desa Tambak Baya</p></div>
+<div id="pn-login"><form onsubmit="masuk(event)" autocomplete="off">
+<label class="fw-bold mb-1" for="lg-user">Nama pengguna <span class="text-danger">*</span></label><input id="lg-user" type="text" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" ><div class="small-xs mb-3" style="margin-top:-.75rem" id="lg-bantu"></div>
+<label class="fw-bold mb-1" for="lg-pass">Sandi <span class="text-danger">*</span></label><input id="lg-pass" type="password" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" >
+<div id="lg-setup" class="d-none"><label class="fw-bold mb-1" for="lg-pass2">Ulangi sandi <span class="text-danger">*</span></label><input id="lg-pass2" type="password" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" ><label class="fw-bold mb-1" for="lg-email">Email pemulihan (Gmail) <span class="text-danger">*</span></label><input id="lg-email" type="email" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" ><label class="fw-bold mb-1" for="lg-hp">No. telepon pemulihan <span class="text-danger">*</span></label><input id="lg-hp" type="tel" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" ><p class="small-xs text-muted-2">Sandi minimal 10 karakter dengan huruf besar, huruf kecil, dan angka. Email/telepon dipakai untuk lupa sandi.</p></div>
+<div class="border small d-inline-block px-2 py-1 mb-2">CAPTCHA</div>
+<p class="small mb-1">This question is for testing whether or not you are a human visitor and to prevent automated spam submissions.</p>
+<div class="d-flex align-items-center gap-2 mb-2"><canvas id="lg-canvas" width="160" height="50"></canvas><button type="button" class="btn btn-sm btn-outline-secondary" onclick="buatCaptcha()" aria-label="Ganti kode"><i class="bi bi-arrow-repeat"></i></button></div>
+<label class="fw-bold mb-1" for="lg-captcha">What code is in the image? <span class="text-danger">*</span></label><input id="lg-captcha" type="text" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" >
+<button id="lg-tombol" class="btn text-white fw-semibold px-3" style="background:#2F7A50;border-radius:0"></button><a id="lg-lupa" href="#" class="ms-3 small" onclick="panelLupa(true);return false">Lupa sandi?</a>
+</form></div>
+<div id="pn-lupa" class="d-none"><h2 class="h5 fw-bold mb-3">Lupa Sandi</h2>
+<div id="lp-1"><p class="small">Pilih tujuan pengiriman kode verifikasi (harus sama dengan yang didaftarkan).</p>
+<div class="btn-group w-100 mb-3"><input type="radio" class="btn-check" name="lp-kanal" id="lp-e" value="email" checked><label class="btn btn-outline-secondary" for="lp-e">Email (Gmail)</label><input type="radio" class="btn-check" name="lp-kanal" id="lp-h" value="hp"><label class="btn btn-outline-secondary" for="lp-h">No. Telepon</label></div>
+<label class="fw-bold mb-1" for="lp-tujuan">Email atau nomor telepon terdaftar</label><input id="lp-tujuan" type="text" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" ><button type="button" class="btn text-white fw-semibold px-3" style="background:#2F7A50;border-radius:0" onclick="kirimOTP()">KIRIM KODE</button></div>
+<div id="lp-2" class="d-none"><p class="small" id="lp-info"></p><div id="lp-demo" class="alert bg-warning-soft small d-none"></div>
+<label class="fw-bold mb-1" for="lp-kode">Kode verifikasi (6 angka)</label><input id="lp-kode" type="text" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" inputmode="numeric" maxlength="6"><label class="fw-bold mb-1" for="lp-baru">Sandi baru</label><input id="lp-baru" type="password" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" ><label class="fw-bold mb-1" for="lp-baru2">Ulangi sandi baru</label><input id="lp-baru2" type="password" class="form-control mb-3" style="background:#e5e5e5" autocomplete="off" ><button type="button" class="btn text-white fw-semibold px-3" style="background:#2F7A50;border-radius:0" onclick="resetSandi()">RESET SANDI</button></div>
+<a href="#" class="d-block small mt-3" onclick="panelLupa(false);return false">← Kembali ke login</a></div></div></div>
+<div id="view-admin" class="d-none">
+    <div class="d-flex">
+        <!-- Sidebar (desktop) -->
+        <aside class="admin-sidebar bg-brand-v text-white d-none d-lg-flex flex-column justify-content-between flex-shrink-0">
+            <div>
+                <div class="d-flex align-items-center gap-2 p-3 border-bottom border-light border-opacity-25">
+                    <span class="logo-chip"><img class="logo-desa" alt="Logo Desa"></span>
+                    <div><p class="small fw-bold text-uppercase mb-0">Pendataan Desa</p><p class="small-xs mb-0" style="color:#BAE6FD">Desa Tambak Baya</p></div>
+                </div>
+                <nav class="nav flex-column p-2 gap-1" id="adminNav">
+                    <a class="nav-link active" href="#" data-tab="penduduk"><i class="bi bi-people"></i>Master Data Penduduk</a>
+                    <a class="nav-link" href="#" data-tab="kk"><i class="bi bi-house-door"></i>Data Kartu Keluarga (KK)</a>
+                    <a class="nav-link" href="#" data-tab="mutasi"><i class="bi bi-arrow-left-right"></i>Pencatatan Mutasi</a>
+                    <a class="nav-link" href="#" data-tab="bantuan"><i class="bi bi-gift"></i>Penerima Bantuan</a>
+                    <a class="nav-link" href="#" data-tab="laporan"><i class="bi bi-file-earmark-excel"></i>Sheets, Excel & Laporan</a>
+                    <a class="nav-link" href="#" data-tab="konten"><i class="bi bi-pencil-square"></i>Konten Website</a>
+                </nav>
+            </div>
+            <div class="p-3 border-top border-light border-opacity-25 small-xs" style="color:#BAE6FD">
+                <p class="fw-bold text-white mb-0">Operator Pendataan</p>
+                <p class="mb-2">Kaur Pemerintahan Desa</p>
+            </div>
+        </aside>
+
+        <div class="flex-grow-1" style="min-width:0">
+            <!-- Header admin -->
+            <header class="bg-white border-bottom px-3 px-md-4 py-3 d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <div>
+                    <h1 class="h5 fw-bold mb-0">Manajemen Basis Data Kependudukan</h1>
+                    <p class="small-xs text-muted-2 mb-0">Pemerintah Desa Tambak Baya, Kecamatan Garawangi, Kabupaten Kuningan</p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <button type="button" id="sh-chip" class="badge rounded-pill border-0 fw-medium bg-sky-badge d-none d-md-inline" onclick="switchAdminTab('laporan')" title="Buka pengaturan Google Sheets"></button>
+                    <button class="btn btn-outline-danger btn-sm" onclick="keluarOperator()"><i class="bi bi-box-arrow-right me-1"></i>Keluar</button>
+                    <div class="text-end d-none d-sm-block">
+                        <p class="small fw-bold mb-0">Operator Desa</p>
+                        <p class="small-xs text-muted-2 mb-0">Kaur Pemerintahan</p>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Tab mobile -->
+            <div class="d-lg-none bg-white border-bottom px-3 py-2 overflow-auto">
+                <ul class="nav nav-pills flex-nowrap small" id="adminNavMobile">
+                    <li class="nav-item"><a class="nav-link active text-nowrap" href="#" data-tab="penduduk">Penduduk</a></li>
+                    <li class="nav-item"><a class="nav-link text-nowrap" href="#" data-tab="kk">KK</a></li>
+                    <li class="nav-item"><a class="nav-link text-nowrap" href="#" data-tab="mutasi">Mutasi</a></li>
+                    <li class="nav-item"><a class="nav-link text-nowrap" href="#" data-tab="bantuan">Bantuan</a></li>
+                    <li class="nav-item"><a class="nav-link text-nowrap" href="#" data-tab="laporan">Sheets</a></li>
+                    <li class="nav-item"><a class="nav-link text-nowrap" href="#" data-tab="konten">Konten</a></li>
+                </ul>
+            </div>
+
+            <main class="p-3 p-md-4">
+                <div id="tanda-simpan" class="d-none alert alert-danger small">Browser ini tidak mengizinkan penyimpanan. Perubahan akan hilang saat halaman ditutup — ekspor ke Excel sebelum keluar.</div>
+                <!-- Ringkasan -->
+                <div class="row g-3 mb-4">
+                    <div class="col-sm-6 col-xl-3"><div class="card card-shadow h-100"><div class="card-body">
+                        <p class="kpi-label mb-1">Total Jiwa Tercatat</p>
+                        <p id="admin-total-jiwa" class="h4 fw-800 text-brand mb-1"></p>
+                        <p id="admin-lp" class="small-xs text-muted-2 mb-0"></p>
+                    </div></div></div>
+                    <div class="col-sm-6 col-xl-3"><div class="card card-shadow h-100"><div class="card-body">
+                        <p class="kpi-label mb-1">Total Kartu Keluarga</p>
+                        <p id="admin-total-kk" class="h4 fw-800 mb-1"></p>
+                        <p id="admin-rata-kk" class="small-xs text-muted-2 mb-0"></p>
+                    </div></div></div>
+                    <div class="col-sm-6 col-xl-3"><div class="card card-shadow h-100"><div class="card-body">
+                        <p class="kpi-label mb-1">Mutasi Bulan Ini</p>
+                        <p id="admin-mutasi-count" class="h4 fw-800 text-sky mb-1"></p>
+                        <p class="small-xs text-muted-2 mb-0">Lahir, Meninggal, Pindah, Datang</p>
+                    </div></div></div>
+                    <div class="col-sm-6 col-xl-3"><div class="card card-shadow h-100"><div class="card-body">
+                        <p class="kpi-label mb-1">Kelengkapan NIK</p>
+                        <p id="admin-nik" class="h4 fw-800 text-success mb-1"></p>
+                        <p class="small-xs text-muted-2 mb-0">NIK berisi 16 angka</p>
+                    </div></div></div>
+                </div>
+
+                <!-- TAB 1: Master Data Penduduk -->
+                <div id="admin-tab-penduduk" class="admin-tab card card-shadow overflow-hidden">
+                    <div class="card-header bg-white p-3 p-md-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                        <div>
+                            <h2 class="h6 fw-bold mb-1">Buku Induk Penduduk (Master Data Individu)</h2>
+                            <p class="small-xs text-muted-2 mb-0">Pengelolaan data demografi individu per NIK dan wilayah RT/RW</p>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2 align-self-start">
+                            <button id="btn-mask-toggle" class="btn btn-outline-secondary btn-sm" onclick="toggleNikMasking()"><i class="bi bi-eye-slash me-1"></i>Privasi NIK: Disamarkan</button>
+                            <button class="btn btn-brand btn-sm" onclick="bukaFormPenduduk()"><i class="bi bi-plus-lg me-1"></i>Tambah Penduduk Baru</button>
+                        </div>
+                    </div>
+                    <div class="bg-light border-bottom p-3">
+                        <div class="row g-2">
+                            <div class="col-md-6">
+                                <div class="input-group input-group-sm">
+                                    <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+                                    <input type="text" id="search-penduduk-input" class="form-control" placeholder="Cari NIK, Nomor KK, atau Nama Lengkap..." oninput="renderPenduduk()">
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <select id="filter-dusun-select" class="form-select form-select-sm" onchange="renderPenduduk()">
+                                    <option value="ALL">Semua Dusun</option>
+                                    <option value="Dusun I">Dusun I</option>
+                                    <option value="Dusun II">Dusun II</option>
+                                </select>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <select id="filter-status-select" class="form-select form-select-sm" onchange="renderPenduduk()">
+                                    <option value="ALL">Semua Status</option>
+                                    <option value="Tetap">Penduduk Tetap</option>
+                                    <option value="Pendatang">Pendatang Baru</option>
+                                    <option value="Pindah Keluar">Pindah</option>
+                                    <option value="Meninggal">Meninggal</option>
+                                </select>
+                            </div>
+                            <div class="col-6 col-md-3"><select id="filter-usia-select" class="form-select form-select-sm" aria-label="Filter usia" onchange="renderPenduduk()"><option value="ALL">Semua Usia</option><option>Balita (0-4)</option><option>Anak (5-11)</option><option>Remaja (12-17)</option><option>Dewasa (18-59)</option><option>Lansia (60+)</option></select></div>
+                        </div>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle small mb-0">
+                            <thead><tr><th>NIK & No. KK</th><th>Nama Lengkap</th><th>L/P & Tgl Lahir</th><th>Wilayah Dusun</th><th>Pendidikan & Pekerjaan</th><th>Status</th><th class="text-end">Aksi</th></tr></thead>
+                            <tbody id="master-penduduk-tbody"></tbody>
+                        </table>
+                    </div>
+                    <div id="penduduk-jumlah" class="card-footer bg-white small-xs text-muted-2"></div>
+                </div>
+
+                <!-- TAB 2: Data KK -->
+                <div id="admin-tab-kk" class="admin-tab card card-shadow overflow-hidden d-none">
+                    <div class="card-header bg-white p-3 p-md-4">
+                        <h2 class="h6 fw-bold mb-1">Data Kartu Keluarga (KK) Desa Tambak Baya</h2>
+                        <p class="small-xs text-muted-2 mb-0">Pengelompokan anggota keluarga berdasarkan Nomor Kartu Keluarga</p>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle small mb-0">
+                            <thead><tr><th>Nomor Kartu Keluarga</th><th>Nama Kepala Keluarga</th><th>Alamat Wilayah</th><th class="text-center">Jumlah Anggota</th><th class="text-end">Rincian</th></tr></thead>
+                            <tbody id="kk-tbody"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- TAB 3: Mutasi -->
+                <div id="admin-tab-mutasi" class="admin-tab row g-4 d-none">
+                    <div class="col-lg-4">
+                        <div class="card card-shadow h-100"><div class="card-body p-4">
+                            <h2 class="h6 fw-bold mb-1">Catat Peristiwa Mutasi</h2>
+                            <p class="small-xs text-muted-2 pb-3 mb-3 border-bottom">Pembaruan status kelahiran, kematian, atau perpindahan</p>
+                            <form onsubmit="handleMutasiSubmit(event)" class="d-grid gap-3 small">
+                                <div><label class="form-label fw-semibold small mb-1">Jenis Peristiwa Mutasi</label>
+                                    <select id="mutasi-jenis" class="form-select form-select-sm" onchange="aturFormMutasi()">
+                                        <option value="Kelahiran">Lahir (+)</option><option value="Kematian">Meninggal (-)</option><option value="Pindah Keluar">Pindah (-)</option><option value="Pindah Datang">Datang (+)</option></select></div>
+                                <div id="mutasi-keluar" class="d-grid gap-3">
+                                    <div><label class="form-label fw-semibold small mb-1">NIK Penduduk</label><input type="text" id="mutasi-nik" maxlength="16" class="form-control form-control-sm mono" placeholder="16 digit NIK" oninput="cekMutasiNIK()"><div id="mutasi-info" class="small-xs text-muted-2 mt-1">Ketik NIK penduduk yang sudah terdaftar.</div></div>
+                                    <div><label class="form-label fw-semibold small mb-1">Tanggal Peristiwa</label><input type="date" id="mutasi-tanggal" class="form-control form-control-sm"></div>
+                                </div>
+                                <div id="mutasi-masuk" class="small-xs text-muted-2 d-none">Tombol di bawah membuka formulir penduduk. Setelah disimpan, mutasinya tercatat otomatis.</div>
+                                <button type="submit" class="btn btn-brand"><i class="bi bi-save me-1"></i> Lanjutkan & Catat</button>
+                            </form>
+                        </div></div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="card card-shadow h-100 overflow-hidden">
+                            <div class="card-header bg-white p-3 p-md-4">
+                                <h2 class="h6 fw-bold mb-1">Log Riwayat Mutasi Kependudukan</h2>
+                                <p class="small-xs text-muted-2 mb-0">Catatan kronologis perubahan populasi Desa Tambak Baya</p>
+                            </div>
+                            <div class="table-responsive">
+                                <table class="table table-hover align-middle small mb-0">
+                                    <thead><tr><th>Tanggal</th><th>Peristiwa</th><th>Nama & NIK</th><th>Dusun</th><th></th></tr></thead>
+                                    <tbody id="mutasi-log-tbody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: Penerima Bantuan -->
+                <div id="admin-tab-bantuan" class="admin-tab d-none">
+                    <div class="row g-3 mb-3">
+                        <div class="col-sm-6 col-xl-3"><div class="card h-100"><div class="card-body"><p class="kpi-label mb-1">Penerima Aktif</p><p class="h4 fw-800 text-brand mb-1" id="b-penerima"></p><p class="small-xs text-muted-2 mb-0">Ditetapkan / disalurkan</p></div></div></div>
+                        <div class="col-sm-6 col-xl-3"><div class="card h-100"><div class="card-body"><p class="kpi-label mb-1">Usulan Menunggu</p><p class="h4 fw-800 text-sky mb-1" id="b-usul"></p><p class="small-xs text-muted-2 mb-0">Belum ditetapkan</p></div></div></div>
+                        <div class="col-sm-6 col-xl-3"><div class="card h-100"><div class="card-body"><p class="kpi-label mb-1">Penyaluran Selesai</p><p class="h4 fw-800 text-success mb-1" id="b-salur"></p><p class="small-xs text-muted-2 mb-0">Semua periode tercatat</p></div></div></div>
+                        <div class="col-sm-6 col-xl-3"><div class="card h-100"><div class="card-body"><p class="kpi-label mb-1">Perlu Diperiksa</p><p class="h4 fw-800 mb-1" id="b-cek"></p><p class="small-xs text-muted-2 mb-0" id="b-cek-ket"></p></div></div></div>
+                    </div>
+                    <div class="card card-shadow overflow-hidden">
+                        <div class="card-header bg-white p-3 p-md-4 d-flex flex-column flex-md-row justify-content-between gap-3">
+                            <div><h2 class="h6 fw-bold mb-1">Daftar Penerima Bantuan</h2><p class="small-xs text-muted-2 mb-0">Data lengkap hanya untuk operator. Halaman publik hanya menampilkan jumlah.</p></div>
+                            <button class="btn btn-brand btn-sm align-self-start" onclick="bukaFormBantuan()"><i class="bi bi-plus-lg me-1"></i>Tambah Penerima</button>
+                        </div>
+                        <div class="bg-light border-bottom p-3"><div class="row g-2">
+                            <div class="col-md-6"><input id="cari-bantuan" class="form-control form-control-sm" placeholder="Cari nama atau NIK..." oninput="renderBantuan()"></div>
+                            <div class="col-6 col-md-3"><select id="filter-program" class="form-select form-select-sm" onchange="renderBantuan()"></select></div>
+                            <div class="col-6 col-md-3"><select id="filter-status-bantuan" class="form-select form-select-sm" onchange="renderBantuan()"></select></div>
+                        </div></div>
+                        <div class="table-responsive"><table class="table table-hover align-middle small mb-0">
+                            <thead><tr><th>Penerima</th><th>Dusun</th><th>Keterangan Penerima</th><th>Status</th><th class="text-end">Aksi</th></tr></thead>
+                            <tbody id="bantuan-tbody"></tbody>
+                        </table></div>
+                    </div>
+                </div>
+
+<!-- TAB: Excel & Laporan -->
+                <div id="admin-tab-laporan" class="admin-tab d-none">
+                    <div class="card card-shadow mb-3" id="card-sheets"><div class="card-body p-3 p-md-4">
+                        <h2 class="h6 fw-bold mb-1"><i class="bi bi-cloud-check me-1 text-sky"></i>Penyimpanan Otomatis Google Sheets</h2>
+                        <p class="small-xs text-muted-2 mb-3">Setiap kali data penduduk, mutasi, atau bantuan berubah, salinannya otomatis dikirim ke Google Sheets desa. Website publik membaca rekap anonim dari sini.</p>
+                        <div id="sh-pesan" class="alert bg-sky-soft border-sky small py-2 mb-3"></div>
+                        <div class="row g-2 align-items-end">
+                            <div class="col-md-5"><label class="form-label fw-semibold small mb-1" for="sh-kunci">Kunci rahasia (sama dengan di Code.gs)</label><input id="sh-kunci" type="password" class="form-control form-control-sm" autocomplete="off" placeholder="Isi sekali di tiap komputer operator"></div>
+                            <div class="col-md-7 d-flex flex-wrap gap-2">
+                                <button type="button" class="btn btn-brand btn-sm" onclick="simpanKunciSheets()"><i class="bi bi-plug me-1"></i>Simpan Kunci & Hubungkan</button>
+                                <button type="button" class="btn btn-outline-brand btn-sm" onclick="ambilDariSheets()"><i class="bi bi-cloud-download me-1"></i>Ambil dari Sheets</button>
+                                <button type="button" class="btn btn-soft btn-sm" onclick="timpaSheets()"><i class="bi bi-cloud-upload me-1"></i>Timpa Sheets dengan data ini</button>
+                            </div>
+                        </div>
+                    </div></div>
+                    <div class="card card-shadow mb-3"><div class="card-body p-3 p-md-4">
+                        <h2 class="h6 fw-bold mb-1">Pindahkan Data lewat Excel</h2>
+                        <p class="small-xs text-muted-2 mb-3">Unduh template → salin data desa ke template → impor. Data diperiksa dulu sebelum disimpan.</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <button class="btn btn-outline-brand btn-sm" onclick="unduhTemplate()"><i class="bi bi-download me-1"></i>1. Unduh Template</button>
+                            <label class="btn btn-brand btn-sm mb-0" for="file-excel"><i class="bi bi-upload me-1"></i>2. Impor File Excel</label>
+                            <input type="file" id="file-excel" class="visually-hidden" accept=".xlsx" onchange="pilihFileExcel(this)">
+                            <button class="btn btn-soft btn-sm" onclick="eksporExcel()"><i class="bi bi-file-earmark-excel me-1"></i>Ekspor / Cadangkan (.xlsx)</button>
+                            <button class="btn btn-outline-secondary btn-sm" onclick="eksporCSV()"><i class="bi bi-filetype-csv me-1"></i>CSV Penduduk</button>
+                        </div>
+                    </div></div>
+                    <div class="card card-shadow mb-3">
+                        <div class="card-header bg-white p-3 p-md-4"><h2 class="h6 fw-bold mb-1">Laporan Rekapitulasi Kependudukan</h2><p class="small-xs text-muted-2 mb-0">Dihitung otomatis dari data penduduk dan mutasi tahun berjalan</p></div>
+                        <div class="card-body p-3 p-md-4"><div class="table-responsive">
+                            <table class="table table-bordered table-hover align-middle small mb-0 text-center">
+                                <thead><tr><th class="text-start">Wilayah Dusun</th><th>Jumlah KK</th><th>Laki-Laki</th><th>Perempuan</th><th>Total Jiwa</th><th>Mutasi (+/-)</th></tr></thead>
+                                <tbody id="laporan-tbody"></tbody><tfoot id="laporan-tfoot" class="table-light fw-bold"></tfoot>
+                            </table>
+                        </div></div>
+                    </div>
+                    <div class="card card-shadow"><div class="card-body p-3 p-md-4">
+                        <h2 class="h6 fw-bold mb-3">Riwayat Aktivitas (tercatat otomatis)</h2>
+                        <ul id="riwayat-list" class="list-group list-group-flush small" style="max-height:20rem;overflow:auto"></ul>
+                        <div class="border-top pt-3 mt-3 d-flex flex-wrap gap-2">
+                            <button class="btn btn-outline-secondary btn-sm" onclick="muatContoh()">Muat data contoh</button>
+                            <button class="btn btn-outline-danger btn-sm" onclick="kosongkanData()">Kosongkan semua data</button>
+                        </div>
+                    </div></div>
+                </div>
+
+                <!-- TAB: Konten Website -->
+                <div id="admin-tab-konten" class="admin-tab card card-shadow d-none"><div class="card-body p-3 p-md-4">
+                    <h2 class="h6 fw-bold mb-1">Konten Website</h2>
+                    <p class="small-xs text-muted-2 mb-3">Ubah sambutan, pengumuman, kontak, dan berita tanpa menyentuh kode.</p>
+                    <form onsubmit="handleSimpanInfo(event)"><div class="row g-3" id="form-info-isi"></div>
+                        <button class="btn btn-brand btn-sm mt-3" type="submit"><i class="bi bi-save me-1"></i>Simpan Konten</button></form>
+<hr class="my-4"><h3 class="h6 fw-bold mb-2">Foto Kepala Desa</h3>
+<input type="file" accept="image/*" class="form-control form-control-sm mb-4" style="max-width:24rem" onchange="gantiFotoKades(this)">
+<div class="d-flex justify-content-between align-items-center mb-2"><div><h3 class="h6 fw-bold mb-0">Berita & Kegiatan</h3><p class="small-xs text-muted-2 mb-0">Tulis berita seperti posting: judul, isi, dan foto. Langsung tampil di website.</p></div><button class="btn btn-brand btn-sm" onclick="formBerita()"><i class="bi bi-plus-lg me-1"></i>Tulis Berita</button></div>
+<div id="adm-berita"></div>
+<hr class="my-4"><h3 class="h6 fw-bold mb-2">Keamanan Akun</h3><div class="row g-2" style="max-width:36rem"><div class="col-sm-6"><label class="form-label fw-semibold small mb-1">Email pemulihan (Gmail)</label><input id="ak-email" type="email" class="form-control form-control-sm"></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1">No. telepon pemulihan</label><input id="ak-hp" class="form-control form-control-sm" inputmode="tel"></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1">Sandi saat ini</label><input id="ak-lama" type="password" autocomplete="current-password" class="form-control form-control-sm"></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1">Sandi baru (kosongkan jika tidak diganti)</label><input id="ak-baru" type="password" autocomplete="new-password" class="form-control form-control-sm"></div><div class="col-12"><button type="button" class="btn btn-brand btn-sm" onclick="simpanAkun()">Simpan Keamanan Akun</button></div></div>
+                </div></div>
+            </main>
+        </div>
+    </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- MODAL BOOTSTRAP                                                        -->
+<!-- ===================================================================== -->
+
+<!-- Modal: Tambah Penduduk -->
+<div class="modal fade" id="modal-tambah-penduduk" tabindex="-1" aria-labelledby="lblTambah" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 overflow-hidden">
+            <div class="modal-header bg-brand text-white">
+                <h5 class="modal-title h6 fw-bold text-uppercase" id="lblTambah">Input Data Penduduk Baru</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+            </div>
+            <form id="form-penduduk" onsubmit="handleSimpanPenduduk(event)">
+                <div class="modal-body p-4">
+                    <div class="row g-3 small"><div class="col-12" id="wrap-asal"><label class="form-label fw-semibold small mb-1" for="add-asal">Asal pencatatan (mutasi dicatat otomatis)</label><select id="add-asal" class="form-select"><option value="Data Awal">Data awal / sudah lama tinggal</option><option value="Kelahiran">Lahir</option><option value="Pindah Datang">Datang (pindah masuk)</option></select></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="add-nik">NIK</label><input id="add-nik" class="form-control" required maxlength="16" inputmode="numeric" placeholder="16 digit"></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="add-kk">Nomor KK</label><input id="add-kk" class="form-control" required maxlength="16" inputmode="numeric" placeholder="16 digit"></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="add-nama">Nama Lengkap</label><input id="add-nama" class="form-control" required></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="add-jk">Jenis Kelamin</label><select id="add-jk" class="form-select"></select></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="add-tempat">Tempat Lahir</label><input id="add-tempat" class="form-control" ></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="add-lahir">Tanggal Lahir</label><input id="add-lahir" class="form-control" type="date" required></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="add-dusun">Dusun</label><select id="add-dusun" class="form-select" required></select></div><div class="col-sm-3"><label class="form-label fw-semibold small mb-1" for="add-rt">RT</label><input id="add-rt" class="form-control" required maxlength="3"></div><div class="col-sm-3"><label class="form-label fw-semibold small mb-1" for="add-rw">RW</label><input id="add-rw" class="form-control" required maxlength="3"></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="add-pendidikan">Pendidikan Terakhir</label><select id="add-pendidikan" class="form-select"></select></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="add-pekerjaan">Pekerjaan</label><select id="add-pekerjaan" class="form-select" required></select></div><div class="col-sm-4"><label class="form-label fw-semibold small mb-1" for="add-kawin">Status Perkawinan</label><select id="add-kawin" class="form-select"></select></div><div class="col-sm-4"><label class="form-label fw-semibold small mb-1" for="add-shdk">Hubungan Keluarga</label><select id="add-shdk" class="form-select"></select></div><div class="col-sm-4"><label class="form-label fw-semibold small mb-1" for="add-status">Status Penduduk</label><select id="add-status" class="form-select"></select></div></div>
+                </div>
+                <div class="modal-footer bg-light">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button>
+                    <button type="submit" class="btn btn-brand"><i class="bi bi-save me-1"></i> Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Detail Penduduk -->
+<div class="modal fade" id="modal-detail-penduduk" tabindex="-1" aria-labelledby="lblDetail" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 overflow-hidden">
+            <div class="modal-header bg-brand text-white">
+                <h5 class="modal-title h6 fw-bold text-uppercase" id="lblDetail"><i class="bi bi-person-badge me-1"></i> Biodata Lengkap Penduduk</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+            </div>
+            <div class="modal-body p-0">
+                <ul id="det-list" class="list-group list-group-flush small"></ul>
+            </div>
+            <div class="modal-footer bg-light"><button type="button" class="btn btn-brand btn-sm" data-bs-dismiss="modal">Tutup</button></div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Anggota KK -->
+<div class="modal fade" id="modal-kk-detail" tabindex="-1" aria-labelledby="lblKK" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content border-0 overflow-hidden">
+            <div class="modal-header bg-brand text-white">
+                <div>
+                    <h5 class="modal-title h6 fw-bold text-uppercase mb-0" id="lblKK"><i class="bi bi-people me-1"></i> Susunan Anggota Kartu Keluarga</h5>
+                    <p id="kk-modal-sub" class="small-xs mono mb-0" style="color:#BAE6FD">No. KK: -</p>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+            </div>
+            <div class="modal-body p-4">
+                <div id="kk-anggota" class="d-grid gap-3"></div>
+            </div>
+            <div class="modal-footer bg-light"><button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Tutup</button></div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Penerima Bantuan -->
+<div class="modal fade" id="modal-bantuan" tabindex="-1" aria-labelledby="lblBantuan" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content border-0 overflow-hidden">
+        <div class="modal-header bg-brand text-white"><h5 class="modal-title h6 fw-bold text-uppercase" id="lblBantuan"></h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+        <form id="form-bantuan" onsubmit="handleSimpanBantuan(event)">
+            <div class="modal-body p-4"><div class="row g-3 small">
+                <div class="col-12"><label class="form-label fw-semibold small mb-1" for="bn-nik">NIK Penerima</label><input id="bn-nik" class="form-control mono" required maxlength="16" list="daftar-nik" autocomplete="off" oninput="cekBantuanNIK()"><datalist id="daftar-nik"></datalist><div id="bn-info" class="small-xs text-muted-2 mt-1"></div></div>
+                <div class="col-12"><span class="form-label fw-semibold small d-block mb-1">Program (boleh lebih dari satu)</span><label class="form-check form-check-inline"><input type="checkbox" class="form-check-input bn-prog" value="PKH"> PKH</label><label class="form-check form-check-inline"><input type="checkbox" class="form-check-input bn-prog" value="BPNT / Sembako"> BPNT / Sembako</label><label class="form-check form-check-inline"><input type="checkbox" class="form-check-input bn-prog" value="BLT Dana Desa"> BLT Dana Desa</label></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="bn-periode">Periode</label><input id="bn-periode" class="form-control" required></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="bn-status">Status</label><select id="bn-status" class="form-select"></select></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="bn-tglSalur">Tanggal Salur</label><input id="bn-tglSalur" class="form-control" type="date"></div><div class="col-sm-6"><label class="form-label fw-semibold small mb-1" for="bn-ket">Keterangan</label><input id="bn-ket" class="form-control" ></div>
+            </div></div>
+            <div class="modal-footer bg-light"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button><button type="submit" class="btn btn-brand">Simpan</button></div>
+        </form>
+    </div></div>
+</div>
+
+<!-- Modal: Pratinjau Impor -->
+<div class="modal fade" id="modal-impor" tabindex="-1" aria-labelledby="lblImpor" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content border-0 overflow-hidden">
+        <div class="modal-header bg-brand text-white"><h5 class="modal-title h6 fw-bold text-uppercase" id="lblImpor">Periksa Data Sebelum Impor</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+        <div class="modal-body p-4">
+            <p class="small mb-2">File: <strong id="impor-nama"></strong></p>
+            <div class="row g-2" id="impor-ringkas"></div>
+            <div id="impor-galat"></div>
+            <div class="mt-3 small">
+                <div class="form-check"><input class="form-check-input" type="radio" name="mode-impor" id="mode-gabung" value="gabung"><label class="form-check-label" for="mode-gabung">Gabungkan (data dengan NIK sama diperbarui)</label></div>
+                <div class="form-check"><input class="form-check-input" type="radio" name="mode-impor" id="mode-ganti" value="ganti"><label class="form-check-label" for="mode-ganti">Ganti semua data lama</label></div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button><button type="button" id="impor-tombol" class="btn btn-brand" onclick="terapkanImpor()">Impor Sekarang</button></div>
+    </div></div>
+</div>
+
+<div class="modal fade" id="modal-berita" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"><div class="modal-content border-0 overflow-hidden"><div class="modal-header bg-brand text-white"><h5 class="modal-title h6 fw-bold text-uppercase" id="modal-berita-t">Berita</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div><form onsubmit="simpanBerita(event)"><div class="modal-body p-4"><div class="row g-3 small">
+<div class="col-12"><label class="form-label fw-semibold small mb-1">Judul</label><input id="bt-judul" class="form-control" required maxlength="140"></div>
+<div class="col-6"><label class="form-label fw-semibold small mb-1">Kategori</label><select id="bt-kat" class="form-select"></select></div><div class="col-6"><label class="form-label fw-semibold small mb-1">Tanggal</label><input id="bt-tgl" type="date" class="form-control" required></div>
+<div class="col-12"><label class="form-label fw-semibold small mb-1">Isi berita</label><textarea id="bt-isi" class="form-control" rows="5" required></textarea></div>
+<div class="col-12"><label class="form-label fw-semibold small mb-1">Foto (maks. 5, otomatis dikecilkan)</label><input type="file" accept="image/*" multiple class="form-control" onchange="tambahFoto(this)"><div id="bt-prev" class="d-flex flex-wrap gap-2 mt-2"></div></div>
+<div class="col-12"><div class="form-check"><input id="bt-utama" type="checkbox" class="form-check-input"><label for="bt-utama" class="form-check-label">Jadikan berita utama (tampil paling atas)</label></div></div></div></div>
+<div class="modal-footer bg-light"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button><button class="btn btn-brand"><i class="bi bi-send me-1"></i>Terbitkan</button></div></form></div></div></div>
+<div class="modal fade" id="modal-baca" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"><div class="modal-content border-0 overflow-hidden"><div class="modal-header bg-brand text-white"><h5 class="modal-title h6 fw-bold text-uppercase" id="modal-baca-t">Berita Desa</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div><div class="modal-body p-0" id="baca-isi"></div></div></div></div>
+<div class="modal fade" id="modal-konfirmasi" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content border-0 overflow-hidden">
+<div class="modal-header bg-brand text-white"><h5 class="modal-title h6 fw-bold text-uppercase" id="kf-judul">Konfirmasi</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+<div class="modal-body p-4 d-flex gap-3 align-items-start"><span class="icon-box flex-shrink-0" id="kf-ikon"><i class="bi bi-question-lg"></i></span><p class="mb-0 pt-1" id="kf-pesan"></p></div>
+<div class="modal-footer bg-light"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button><button type="button" class="btn btn-brand" id="kf-ok">Ya, lanjutkan</button></div></div></div></div>
+<!-- Toast notifikasi -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="toast-box" class="toast align-items-center text-white bg-brand border-0" role="status" aria-live="polite" aria-atomic="true">
+        <div class="d-flex">
+            <div class="toast-body small"><i class="bi bi-check-circle me-1"></i> <span id="toast-msg">Notifikasi sistem</span></div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Tutup"></button>
+        </div>
+    </div>
+</div>
+
+<script>const LOGO_DESA = "assets/foto/logo-desa.png";
+    document.querySelectorAll('img.logo-desa').forEach(img => img.src = LOGO_DESA);
+    document.getElementById('favicon').href = LOGO_DESA;
+</script>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script>
+<script src="js/utama-data.js"></script>
+<script src="js/utama-tampilan.js"></script>
+<script src="js/operator-aksi.js"></script>
+<script src="js/operator-excel.js"></script>
+<script src="js/operator-login.js"></script>
+<script src="js/operator-sheets.js"></script>
+<script src="js/utama-berita.js"></script>
+</body>
+</html>
